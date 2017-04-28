@@ -1,7 +1,8 @@
 Debugging Pyramid with PyCharm
-JANUARY 30, 2011
+
 # http://byatool.com/python/how-to-debug-pylons-with-pycharm/
 # http://www.clausconrad.com/blog/debugging-pyramid-with-pycharm
+
 I recently came across the PyCharm IDE and almost instantly fell in love.
 
 PyCharm is made by JetBrains, the developers of IntelliJ IDEA and ReSharper – these guys have proven their ability to create full-featured, developer-friendly IDEs in the past and its obvious they used their knowledge to create PyCharm, too.
